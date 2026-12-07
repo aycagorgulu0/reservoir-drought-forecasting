@@ -1,0 +1,10 @@
+horizon,approach,months,accuracy
+1 m,persistence,69,0.855072463768116
+1 m,direct classifier,69,0.8840579710144928
+1 m,storage + rules,69,0.927536231884058
+3 m,persistence,67,0.6119402985074627
+3 m,direct classifier,67,0.6417910447761194
+3 m,storage + rules,67,0.8059701492537313
+6 m,persistence,64,0.421875
+6 m,direct classifier,64,0.453125
+6 m,storage + rules,64,0.734375

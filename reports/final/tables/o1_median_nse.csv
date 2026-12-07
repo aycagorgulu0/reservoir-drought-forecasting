@@ -1,0 +1,8 @@
+,1 month(s),3 month(s),6 month(s)
+persistence,0.74,-0.17,-1.05
+climatology,-0.19,-0.16,-0.17
+anomaly_persistence,0.83,0.39,0.01
+ridge_long,0.87,0.4,0.17
+rf_long,0.89,0.49,0.19
+gb_short,0.88,0.49,0.11
+gb_long,0.88,0.46,0.1

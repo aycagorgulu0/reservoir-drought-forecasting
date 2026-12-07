@@ -1,0 +1,121 @@
+group,horizon,model,nse,n
+Entrepeñas + Buendía,1 m,persistence,0.9525523308398824,1
+Alarcón + Contreras,1 m,persistence,0.8034555960178786,1
+Tajo,1 m,persistence,0.7210928963687999,50
+Guadiana,1 m,persistence,0.8102435474410824,39
+Júcar,1 m,persistence,0.7561614698391712,22
+Duero (reference),1 m,persistence,0.6771793151962748,33
+hyperannual (<0.10),1 m,persistence,0.8462395568207237,54
+seasonal (>=0.10),1 m,persistence,0.7155380842693224,51
+Entrepeñas + Buendía,1 m,anomaly_persistence,0.9726495330055336,1
+Alarcón + Contreras,1 m,anomaly_persistence,0.910231260859266,1
+Tajo,1 m,anomaly_persistence,0.8185692996872217,50
+Guadiana,1 m,anomaly_persistence,0.8625106714012168,35
+Júcar,1 m,anomaly_persistence,0.8428324574808526,22
+Duero (reference),1 m,anomaly_persistence,0.8070819225959796,32
+hyperannual (<0.10),1 m,anomaly_persistence,0.8675907848188267,54
+seasonal (>=0.10),1 m,anomaly_persistence,0.8234371267058567,51
+Entrepeñas + Buendía,1 m,rf_long,0.9863035344871193,1
+Alarcón + Contreras,1 m,rf_long,0.9281140623143395,1
+Tajo,1 m,rf_long,0.8789168981345241,50
+Guadiana,1 m,rf_long,0.8946256411314739,39
+Júcar,1 m,rf_long,0.8919418241225769,22
+Duero (reference),1 m,rf_long,0.8631641703705478,33
+hyperannual (<0.10),1 m,rf_long,0.8981293419551051,54
+seasonal (>=0.10),1 m,rf_long,0.8754280239992289,51
+Entrepeñas + Buendía,1 m,gb_short,0.9851516744170605,1
+Alarcón + Contreras,1 m,gb_short,0.9020771829327725,1
+Tajo,1 m,gb_short,0.8754992171260917,50
+Guadiana,1 m,gb_short,0.8788625394349456,39
+Júcar,1 m,gb_short,0.8769489305755237,22
+Duero (reference),1 m,gb_short,0.8348741643500276,33
+hyperannual (<0.10),1 m,gb_short,0.8903387254322959,54
+seasonal (>=0.10),1 m,gb_short,0.8751145633722914,51
+Entrepeñas + Buendía,1 m,gb_long,0.9837389917249848,1
+Alarcón + Contreras,1 m,gb_long,0.9110903740624094,1
+Tajo,1 m,gb_long,0.872871802211354,50
+Guadiana,1 m,gb_long,0.8814355961877606,39
+Júcar,1 m,gb_long,0.8827397099586957,22
+Duero (reference),1 m,gb_long,0.8517828949413465,33
+hyperannual (<0.10),1 m,gb_long,0.8895717347759685,54
+seasonal (>=0.10),1 m,gb_long,0.8707500508650812,51
+Entrepeñas + Buendía,3 m,persistence,0.7313678835781784,1
+Alarcón + Contreras,3 m,persistence,-0.10313797743855369,1
+Tajo,3 m,persistence,-0.6150402013260372,50
+Guadiana,3 m,persistence,0.03707046077260645,39
+Júcar,3 m,persistence,0.06300460918609874,22
+Duero (reference),3 m,persistence,-0.6718669886440454,33
+hyperannual (<0.10),3 m,persistence,0.2217391353776642,54
+seasonal (>=0.10),3 m,persistence,-0.6780135016990674,51
+Entrepeñas + Buendía,3 m,anomaly_persistence,0.8774905226725747,1
+Alarcón + Contreras,3 m,anomaly_persistence,0.6390304005580679,1
+Tajo,3 m,anomaly_persistence,0.3493965200382881,50
+Guadiana,3 m,anomaly_persistence,0.5120923283774435,35
+Júcar,3 m,anomaly_persistence,0.2541353571603638,22
+Duero (reference),3 m,anomaly_persistence,0.35805575361436626,32
+hyperannual (<0.10),3 m,anomaly_persistence,0.4775000150177965,54
+seasonal (>=0.10),3 m,anomaly_persistence,0.36556609024988884,51
+Entrepeñas + Buendía,3 m,rf_long,0.876127266897147,1
+Alarcón + Contreras,3 m,rf_long,0.4698058832915202,1
+Tajo,3 m,rf_long,0.4868255171710776,50
+Guadiana,3 m,rf_long,0.5224815263678326,39
+Júcar,3 m,rf_long,0.3690493738743936,22
+Duero (reference),3 m,rf_long,0.591268873563919,33
+hyperannual (<0.10),3 m,rf_long,0.4890547786264854,54
+seasonal (>=0.10),3 m,rf_long,0.4903630170969637,51
+Entrepeñas + Buendía,3 m,gb_short,0.8617712343486069,1
+Alarcón + Contreras,3 m,gb_short,0.37844852101254767,1
+Tajo,3 m,gb_short,0.47185084054688275,50
+Guadiana,3 m,gb_short,0.5140096829585614,39
+Júcar,3 m,gb_short,0.3665705840948085,22
+Duero (reference),3 m,gb_short,0.5315641411153658,33
+hyperannual (<0.10),3 m,gb_short,0.5017494669001905,54
+seasonal (>=0.10),3 m,gb_short,0.4929652280028045,51
+Entrepeñas + Buendía,3 m,gb_long,0.8529176066504837,1
+Alarcón + Contreras,3 m,gb_long,0.25722750504377,1
+Tajo,3 m,gb_long,0.4478763784273406,50
+Guadiana,3 m,gb_long,0.4728907412409583,39
+Júcar,3 m,gb_long,0.39096566126771615,22
+Duero (reference),3 m,gb_long,0.5119705706267883,33
+hyperannual (<0.10),3 m,gb_long,0.4238280124541725,54
+seasonal (>=0.10),3 m,gb_long,0.48646737717092214,51
+Entrepeñas + Buendía,6 m,persistence,0.5004169951958424,1
+Alarcón + Contreras,6 m,persistence,-0.9248592922243879,1
+Tajo,6 m,persistence,-1.2937585135087324,50
+Guadiana,6 m,persistence,-0.751150535961709,39
+Júcar,6 m,persistence,-0.7851364164949698,22
+Duero (reference),6 m,persistence,-1.6273959686681896,33
+hyperannual (<0.10),6 m,persistence,-0.37409090273527357,54
+seasonal (>=0.10),6 m,persistence,-1.690920768648792,51
+Entrepeñas + Buendía,6 m,anomaly_persistence,0.7786069455969454,1
+Alarcón + Contreras,6 m,anomaly_persistence,0.4503248179089616,1
+Tajo,6 m,anomaly_persistence,0.003517727016619232,50
+Guadiana,6 m,anomaly_persistence,0.1480620950090643,35
+Júcar,6 m,anomaly_persistence,-0.28218358546878186,22
+Duero (reference),6 m,anomaly_persistence,0.08140728329032748,32
+hyperannual (<0.10),6 m,anomaly_persistence,-0.00956820277614956,54
+seasonal (>=0.10),6 m,anomaly_persistence,0.07072520270068416,51
+Entrepeñas + Buendía,6 m,rf_long,0.7438998518616089,1
+Alarcón + Contreras,6 m,rf_long,-0.1576150742176703,1
+Tajo,6 m,rf_long,0.24262299077337746,50
+Guadiana,6 m,rf_long,0.2235476678078715,39
+Júcar,6 m,rf_long,-0.05235968666763591,22
+Duero (reference),6 m,rf_long,0.3432962142209861,33
+hyperannual (<0.10),6 m,rf_long,0.11216891145780405,54
+seasonal (>=0.10),6 m,rf_long,0.2605238309566349,51
+Entrepeñas + Buendía,6 m,gb_short,0.7383009196034823,1
+Alarcón + Contreras,6 m,gb_short,-0.6942701761557293,1
+Tajo,6 m,gb_short,0.16494181969674893,50
+Guadiana,6 m,gb_short,0.1641249530115626,39
+Júcar,6 m,gb_short,-0.07087355967292253,22
+Duero (reference),6 m,gb_short,0.32584929336985424,33
+hyperannual (<0.10),6 m,gb_short,-0.0480610946807023,54
+seasonal (>=0.10),6 m,gb_short,0.17355892069908485,51
+Entrepeñas + Buendía,6 m,gb_long,0.6988656200817545,1
+Alarcón + Contreras,6 m,gb_long,-0.5481458389398024,1
+Tajo,6 m,gb_long,0.14873468007480678,50
+Guadiana,6 m,gb_long,0.12557255506560616,39
+Júcar,6 m,gb_long,-0.1941881615449368,22
+Duero (reference),6 m,gb_long,0.32729355477634947,33
+hyperannual (<0.10),6 m,gb_long,-0.04899823460225372,54
+seasonal (>=0.10),6 m,gb_long,0.15693774556553564,51
