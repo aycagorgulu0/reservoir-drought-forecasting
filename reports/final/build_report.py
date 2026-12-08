@@ -650,8 +650,8 @@ para("The negative result for H2 is the most useful lesson of the project. The e
      "correlation between storage and long rainfall windows, and a descriptive study would have stopped there. "
      "Testing the features on unseen years against simple baselines, and adding each group separately, showed that "
      "this information is already contained in the current storage. The positive result for H3 has a direct "
-     "practical use: the transfer level, the legally binding decision, can be anticipated 3 months ahead in three of "
-     "every four months with a storage forecast and the official rule.", indent=False)
+     f"practical use: the transfer level, the legally binding decision, is anticipated correctly 3 months ahead in "
+     f"{TR('storage + rules', 3):.0%} of the test months with a storage forecast and the official rule.", indent=False)
 
 # ================================================================== 9 conclusions
 h1("9 Conclusions and Future Work")
@@ -665,7 +665,7 @@ bullets([
     "Tree ensembles beat linear regression; the random forest is the most robust learner.",
     "For the Tajo-Segura transfer, forecasting storage and applying the legal rule is the right design.",
     "Past rainfall over 2-3 years adds nothing once current storage is known.",
-    "Reservoirs kept full for hydropower need their own model; their behaviour is driven by operation.",
+    "Reservoirs that are kept almost full (many of them hydropower dams) need their own model; their behaviour is driven by operation.",
 ])
 para("**Future work.** (1) Add seasonal rainfall forecasts (e.g. ECMWF), which address the real source of "
      "uncertainty; (2) add inflows and releases from SAIH, to model operation and the inflow condition of transfer "
@@ -685,5 +685,10 @@ for key, text in REFS.items():
     p.paragraph_format.left_indent, p.paragraph_format.first_line_indent = Inches(0.22), Inches(-0.22)
     p.alignment = WD_ALIGN_PARAGRAPH.LEFT
 
+cp = doc.core_properties
+cp.author = "Ayça Görgülü, Mina Özdoğan, Beyza Nur Balota"
+cp.title = "Forecasting Reservoir Storage and Drought States in the Tajo, Guadiana and Júcar Basins"
+cp.comments = ""
+cp.last_modified_by = "Beyza Nur Balota"
 doc.save(OUT)
 print("saved", OUT)
