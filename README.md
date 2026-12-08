@@ -28,7 +28,8 @@ These reservoirs are *hyperannual*: storage changes much more between years than
 ├── figures/          figures produced by the scripts
 ├── reports/
 │   ├── deliverable_1/  problem definition (PDF + script that generated its first draft)
-│   └── deliverable_2/  data selection, preprocessing and transformation
+│   ├── deliverable_2/  data selection, preprocessing and transformation
+│   └── final/          final report (ACM), report script, result tables, BigML evaluation
 ├── docs/             project summary and literature review
 └── requirements.txt
 ```
@@ -114,4 +115,13 @@ Everything fitted on the data (State Index reference values, monthly averages, s
 |---|---|---|
 | 1. Problem definition | 30 Oct 2026 | [reports/deliverable_1/Deliverable1.pdf](reports/deliverable_1/Deliverable1.pdf) |
 | 2. Data selection, preprocessing and transformation | 27 Nov 2026 | `reports/deliverable_2/` |
-| 3. Modelling and results | 16 Dec 2026 | |
+| 3. Final report and presentation | 16 Dec 2026 | [reports/final/FinalReport.pdf](reports/final/FinalReport.pdf), notebook [notebooks/2.0-model-results.ipynb](notebooks/2.0-model-results.ipynb) ([open in Colab](https://colab.research.google.com/github/aycagorgulu0/reservoir-drought-forecasting/blob/main/notebooks/2.0-model-results.ipynb)), BigML evaluation in `reports/final/bigml/` |
+
+## Final results (test years 2021-2026)
+
+All models are trained on 1988-2020 and tested once on 2021-2026. Full numbers are in [reports/final/FinalReport.pdf](reports/final/FinalReport.pdf) and `reports/final/tables/`.
+
+- **O1 storage forecast:** random forest and gradient boosting beat the three baselines at every horizon (median NSE at 3 months: random forest 0.49, best baseline 0.39); hyperannual reservoirs are as predictable as seasonal ones at 1-3 months but harder at 6 months.
+- **O2 transfer level:** forecasting storage and applying the official rules predicts the Tajo-Segura transfer level better than a direct classifier.
+- **O3 clusters:** one model per reservoir cluster gives the lowest error at 6 months.
+- **BigML check:** a BigML Decision Forest on the same rows reaches RMSE 11.10 and R² 0.83 at 3 months (Python random forest: RMSE 10.32, R² 0.85).
